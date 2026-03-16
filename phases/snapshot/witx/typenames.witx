@@ -1771,3 +1771,18 @@
 ;;; 
 ;;; See wasix/context.h for more details
 (typename $context_id u64)
+
+(typename $timeval
+  (record
+    (field $tv_sec $timestamp)
+    (field $tv_usec $timestamp)
+  )
+)
+
+;;; Signal action.
+(typename $itimerval
+  (record
+    (field $it_interval $timeval)
+    (field $it_value $timeval)
+  )
+)
